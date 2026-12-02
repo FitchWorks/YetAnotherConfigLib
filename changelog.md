@@ -11,4 +11,4 @@
 
 ### Changes
 
-- Port to 26.4-snapshot-7
+- Reset buttons now use a dedicated font icon and narrate as "Reset <option>"
